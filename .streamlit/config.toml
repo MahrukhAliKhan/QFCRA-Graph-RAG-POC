@@ -1,0 +1,8 @@
+# Sea-blue primary + burgundy accents in CSS (frontend/app.py)
+
+[theme]
+primaryColor = "#0D9488"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#1E293B"
+font = "sans serif"

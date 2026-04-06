@@ -1,0 +1,18 @@
+venv/
+.env
+data/
+__pycache__/
+logs/
+data/
+extracted_text/
+docs/
+chunks.json
+validation_report.json
+# ----------------------------
+# Images / Artifacts (optional)
+# ----------------------------
+# Uncomment if auto-generated
+*.png
+*.jpg
+*.jpeg
+*.svg
